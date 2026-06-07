@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ray Electronics</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">⚡ Ray Electronics</div>
+
+    <div class="header-right">
+        <span>📞 +91 7384650732</span>
+        <span>📧 national.electronics.ray@gmail.com</span>
+        <div class="cart-info">
+            🛒 <span id="cart-count">0</span>
+        </div>
+    </div>
+</header>
+
+<div class="container">
+
+    <!-- SEARCH -->
+    <input
+        type="text"
+        id="search"
+        placeholder="Search products..."
+        onkeyup="searchProducts()"
+    >
+
+    <!-- PRODUCTS LOAD FROM GOOGLE SHEET -->
+    <div id="product-grid" class="product-grid">
+        <p style="text-align:center;">
+            Loading products...
+        </p>
+    </div>
+
+    <!-- CART -->
+    <div class="cart-section">
+
+        <h2>🛒 Your Cart</h2>
+
+        <div id="cart-items"></div>
+
+        <h3 id="cart-total">
+            Total: ₹0
+        </h3>
+
+        <button
+            class="order-btn"
+            onclick="orderWhatsApp()"
+        >
+            Order via WhatsApp
+        </button>
+
+        <button
+            class="order-btn"
+            onclick="orderEmail()"
+        >
+            Order via Email
+        </button>
+
+    </div>
+
+</div>
+
+<footer>
+
+    <h3>Ray Electronics</h3>
+
+    <p>
+        Email:
+        national.electronics.ray@gmail.com
+    </p>
+
+    <p>
+        Phone:
+        +91 7384650732
+    </p>
+
+    <p>
+        © 2026 Ray Electronics.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
